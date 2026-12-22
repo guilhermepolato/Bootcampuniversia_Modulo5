@@ -55,7 +55,7 @@ Abaixo, algumas prévias das páginas desenvolvidas:
 
 ## 💻 Tecnologias Utilizadas
 
-- ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) **Power BI Desktop**
+- ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) 
 - 🧮 **DAX** *(Data Analysis Expressions)* para criação de medidas e colunas calculadas.
 - 🎛️ **Filtros e Segmentadores** interativos de dados (Ano, País).
 
