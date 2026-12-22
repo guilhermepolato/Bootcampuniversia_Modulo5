@@ -2,7 +2,7 @@
 
 <p align="center">
   <i>Dashboard Gerencial desenvolvido com foco em <b>User Experience (UX)</b> aplicado a dashboards de Business Intelligence (BI).</i><br>
-  Projeto prático do **Bootcamp Universia – Primeiros Passos em Power BI**.
+
 </p>
 
 ---
